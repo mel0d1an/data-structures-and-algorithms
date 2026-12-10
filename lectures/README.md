@@ -11,6 +11,6 @@
 | 5 | Бинарные деревья поиска и AVL-деревья | [lecture-05-bst-avl.md](lecture-05-bst-avl.md) | 3 |
 | 6 | Поиск в линейных структурах | [lecture-06-search-linear-structures.md](lecture-06-search-linear-structures.md) | 4 |
 | 7 | Поиск подстрок | [lecture-07-substring-search.md](lecture-07-substring-search.md) | 4 |
-| 8 | Хеш-таблицы | — | 4 |
+| 8 | Хеш-таблицы | [lecture-08-hash-tables.md](lecture-08-hash-tables.md) | 4 |
 
 Тематика лекций — по [`docs/rpd.md`](../docs/rpd.md).

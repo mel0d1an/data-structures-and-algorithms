@@ -458,4 +458,4 @@ def boyer_moore_search(text, pattern):
 - R. Karp, M. Rabin. Efficient randomized pattern-matching algorithms // IBM J. Res. Dev. 31(2), 1987 ([карточка](../resources/papers/README.md)).
 - Контрольные вопросы по разделу 4 — [`resources/problem-banks/`](../resources/problem-banks/README.md).
 
-Следующая лекция — хеш-таблицы: хеш-функции, цепочки, открытая адресация.
+Следующая лекция — [хеш-таблицы](lecture-08-hash-tables.md).
